@@ -1,12 +1,12 @@
-1 Frequently asked questions 
+# 1. Frequently asked questions 
 
 ## Usage
 
-### MDAnalysis.app: CRITICAL no distances found between the spin pair!
+### Error message: "MDAnalysis.app: CRITICAL no distances found between the spin pair!"
 Try reducing the distance cut-off. All rotameres might clash within the chosen radius.
 
 
-2 Maintainer notes
+# 2. Maintainer notes
 
 ## Releases
 - update version in setup.py and doc/sphinx/conf.py (use semantic versioning https://semver.org)
