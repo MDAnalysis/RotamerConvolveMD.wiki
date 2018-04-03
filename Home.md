@@ -2,7 +2,8 @@
 
 ## Usage
 
-### Error message: "MDAnalysis.app: CRITICAL no distances found between the spin pair!"
+* Error message: "MDAnalysis.app: CRITICAL no distances found between the spin pair!"
+
 Try reducing the distance cut-off. All rotameres might clash within the chosen radius.
 
 
