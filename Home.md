@@ -19,5 +19,12 @@ cd RotamerConvolveMD
 # Conda packages
 @kain88-de knows how to do it...
 
+Frequently asked questions 
+
+# Usage
+
+## MDAnalysis.app: CRITICAL no distances found between the spin pair!
+Try reducing the distance cut-off. All rotameres might clash within the chosen radius.
+
 
 
