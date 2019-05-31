@@ -13,7 +13,7 @@ Try reducing the distance cut-off. All rotameres might clash within the chosen r
 - update version in setup.py and doc/sphinx/conf.py (use semantic versioning https://semver.org)
 - tag release
 - push to GitHub
-- push to PyPi
+- push to PyPi: `twine upload dist/*`
 - update docs (see below)
 
 ## Docs
